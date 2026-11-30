@@ -1484,21 +1484,6 @@ const dashboardData = {
             "KWh/Kg Plant": 1.0476796273023916,
             "Rs/Kg Plant": 33.55717846249561,
             "No of Grade Changes": 25
-        },
-        {
-            "Month": "2026-11-01",
-            "Plant": "PETPAK",
-            "Production": 3027952.553,
-            "Waste": 103506.11,
-            "Waste %": 3.31,
-            "Down Time": 70.05,
-            "OEE %": 0.8899,
-            "Performance %": 0.9754,
-            "Availability %": 1.0,
-            "Quality %": 1.0,
-            "KWh/Kg Plant": 0.6726777703213261,
-            "Rs/Kg Plant": 23.402459629478937,
-            "No of Grade Changes": 46
         }
     ],
     "productData": [
