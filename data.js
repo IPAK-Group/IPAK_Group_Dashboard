@@ -1484,6 +1484,21 @@ const dashboardData = {
             "KWh/Kg Plant": 1.0476796273023916,
             "Rs/Kg Plant": 33.55717846249561,
             "No of Grade Changes": 25
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Production": 631106.0,
+            "Waste": 8293.0,
+            "Waste %": 0.013,
+            "Down Time": 75.9,
+            "OEE %": 0.9241,
+            "Performance %": 0.9659,
+            "Availability %": 0.9568,
+            "Quality %": 1.0,
+            "KWh/Kg Plant": 1.0476796273023916,
+            "Rs/Kg Plant": 33.55717846249561,
+            "No of Grade Changes": 25
         }
     ],
     "productData": [
