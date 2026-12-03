@@ -16841,7 +16841,7 @@ const dashboardData = {
         },
         {
             "Date": "2026-11-23",
-            "Plant": "GPAK",
+            "Plant": "CPAK",
             "Product Type": "Metalizable",
             "Product": "THOM(HB)15",
             "Production": 3666,
