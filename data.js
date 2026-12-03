@@ -1484,6 +1484,21 @@ const dashboardData = {
             "KWh/Kg Plant": 1.0476796273023916,
             "Rs/Kg Plant": 33.55717846249561,
             "No of Grade Changes": 25
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Production": 612262.4940215001,
+            "Waste": 7941.505978499888,
+            "Waste %": 0.0128,
+            "Down Time": 51.01,
+            "OEE %": 0.9149,
+            "Performance %": 0.9428,
+            "Availability %": 0.9704,
+            "Quality %": 1.0,
+            "KWh/Kg Plant": 1.072,
+            "Rs/Kg Plant": 31.45,
+            "No of Grade Changes": 10
         }
     ],
     "productData": [
@@ -15360,6 +15375,62 @@ const dashboardData = {
             "Product Type": "Low Sealable",
             "Product": "JR-CTH21L-35",
             "Production": 1165.2
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Metalizable",
+            "Product": "JR-CMB21S-25",
+            "Production": 296670.09
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Sealable",
+            "Product": "JR-CTH21-25",
+            "Production": 52588.585549999996
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Metalizable",
+            "Product": "JR-CMB21S-20",
+            "Production": 107402.86299300002
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Metalizable High MBS",
+            "Product": "JR-CMB21SX-25",
+            "Production": 107490.58079
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Metalizable",
+            "Product": "JR-CMB21S-25",
+            "Production": 12371.569580000001
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "White Metalizable",
+            "Product": "JR-CMBW21-40",
+            "Production": 18591.84253
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "White Solid",
+            "Product": "JR-CW21-25",
+            "Production": 16680.07264
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Product Type": "Sealable",
+            "Product": "JR-CTH21-50",
+            "Production": 466.944
         }
     ],
     "eremaData": [
@@ -15956,6 +16027,12 @@ const dashboardData = {
             "Plant": "CPAK",
             "Erema Production": 314.479,
             "Erema(KG/KWH)": 0.37028270288541315
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "CPAK",
+            "Erema Production": 5424.781,
+            "Erema(KG/KWH)": 0.0
         }
     ],
     "trialsData": [
@@ -17538,6 +17615,14 @@ const dashboardData = {
             "Waste": 47810.0,
             "Waste %": 0.073,
             "Down Time": 7.3
+        },
+        {
+            "Month": "2026-11-26",
+            "Plant": "CPAK",
+            "Production": 600109,
+            "Waste": 36210.0,
+            "Waste %": 0.061,
+            "Down Time": 12.0
         }
     ],
     "reconData": [],
