@@ -522,7 +522,7 @@ const dashboardData = {
             "Availability %": 0.885,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 13
         },
         {
@@ -537,7 +537,7 @@ const dashboardData = {
             "Availability %": 0.8595,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 5
         },
         {
@@ -552,7 +552,7 @@ const dashboardData = {
             "Availability %": 0.7786,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 3
         },
         {
@@ -567,7 +567,7 @@ const dashboardData = {
             "Availability %": 0.7255,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 11
         },
         {
@@ -582,7 +582,7 @@ const dashboardData = {
             "Availability %": 0.87375,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 12
         },
         {
@@ -597,7 +597,7 @@ const dashboardData = {
             "Availability %": 0.994,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 0
         },
         {
@@ -612,7 +612,7 @@ const dashboardData = {
             "Availability %": 0.8438,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 34
         },
         {
@@ -627,7 +627,7 @@ const dashboardData = {
             "Availability %": 0.6225,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 19
         },
         {
@@ -642,7 +642,7 @@ const dashboardData = {
             "Availability %": 0.5807,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 39
         },
         {
@@ -657,7 +657,7 @@ const dashboardData = {
             "Availability %": 0.8411,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 39
         },
         {
@@ -672,7 +672,7 @@ const dashboardData = {
             "Availability %": 0.8551,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0,
+            "Rs/Kg Plant": 0.0,
             "No of Grade Changes": 29
         },
         {
@@ -1484,21 +1484,6 @@ const dashboardData = {
             "KWh/Kg Plant": 1.0476796273023916,
             "Rs/Kg Plant": 33.55717846249561,
             "No of Grade Changes": 25
-        },
-        {
-            "Month": "2026-11-01",
-            "Plant": "PETPAK",
-            "Production": 2149637.0909700003,
-            "Waste": 84084.80703000026,
-            "Waste %": 3.76,
-            "Down Time": 233.8,
-            "OEE %": 0.8316,
-            "Performance %": 0.958,
-            "Availability %": 0.8681,
-            "Quality %": 1.0,
-            "KWh/Kg Plant": 0.7,
-            "Rs/Kg Plant": "22.01.",
-            "No of Grade Changes": 30
         }
     ],
     "productData": [
