@@ -16777,13 +16777,13 @@ const dashboardData = {
             "Month": "2026-11-01",
             "Plant": "PETPAK",
             "Erema Production": 161590.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.28
         },
         {
             "Month": "2026-11-01",
             "Plant": "IPAK",
             "Erema Production": 151222.352,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.44
         },
         {
             "Month": "2026-11-01",
@@ -16795,7 +16795,7 @@ const dashboardData = {
             "Month": "2026-11-26",
             "Plant": "GPAK",
             "Erema Production": 208150.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.36
         }
     ],
     "trialsData": [
