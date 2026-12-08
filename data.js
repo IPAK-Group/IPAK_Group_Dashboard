@@ -1488,7 +1488,7 @@ const dashboardData = {
         {
             "Month": "2026-11-01",
             "Plant": "PETPAK",
-            "Production": 0.0,
+            "Production": 2149637.09097,
             "Waste": 84084.80703000026,
             "Waste %": 3.76,
             "Down Time": 233.8,
@@ -17477,7 +17477,7 @@ const dashboardData = {
             "Unnamed: 7": 0.0,
             "Unnamed: 8": 0.0,
             "Unnamed: 9": 0.0,
-            "Unnamed: 10": 2149637.0909700003
+            "Unnamed: 10": 2149637.09097
         },
         {
             "Month": "2026-11-01",
