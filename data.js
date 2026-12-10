@@ -67,7 +67,7 @@ const dashboardData = {
             "Waste": 8857.096386000048,
             "Waste %": 0.0132,
             "Down Time": 79.37,
-            "OEE %": 0.917,
+            "OEE %": 0.9057,
             "Performance %": 0.9413,
             "Availability %": 0.9556,
             "Quality %": 1.0,
@@ -1072,7 +1072,7 @@ const dashboardData = {
             "Waste": 10675.278655000031,
             "Waste %": 0.02302196683638003,
             "Down Time": 240.5,
-            "OEE %": 0.871,
+            "OEE %": 0.8677,
             "Performance %": 0.9004,
             "Availability %": 0.9638,
             "Quality %": 1.0,
@@ -1087,7 +1087,7 @@ const dashboardData = {
             "Waste": 7009.38,
             "Waste %": 0.0116,
             "Down Time": 37.9,
-            "OEE %": 0.894,
+            "OEE %": 0.8915,
             "Performance %": 0.9221,
             "Availability %": 0.952,
             "Quality %": 1.0,
@@ -1117,7 +1117,7 @@ const dashboardData = {
             "Waste": 9762.212433999986,
             "Waste %": 0.0167,
             "Down Time": 107.8,
-            "OEE %": 0.891,
+            "OEE %": 0.8881,
             "Performance %": 0.9361,
             "Availability %": 0.9456,
             "Quality %": 1.0,
@@ -1162,7 +1162,7 @@ const dashboardData = {
             "Waste": 10303.668997500092,
             "Waste %": 0.0189,
             "Down Time": 137.33,
-            "OEE %": 0.869,
+            "OEE %": 0.8649,
             "Performance %": 0.9002,
             "Availability %": 0.9609,
             "Quality %": 1.0,
@@ -1237,7 +1237,7 @@ const dashboardData = {
             "Waste": 8324.40300000005,
             "Waste %": 0.0133,
             "Down Time": 40.81,
-            "OEE %": 0.925,
+            "OEE %": 0.9234,
             "Performance %": 0.9627,
             "Availability %": 0.9592,
             "Quality %": 1.0,
@@ -1323,8 +1323,8 @@ const dashboardData = {
         {
             "Month": "2026-10-01",
             "Plant": "IPAK",
-            "Production": 2103406.5594300004,
-            "Waste": 82340.0,
+            "Production": 2106410.0,
+            "Waste": 82500.0,
             "Waste %": 0.03767133917917393,
             "Down Time": 82.8,
             "OEE %": 0.8548,
@@ -1432,7 +1432,7 @@ const dashboardData = {
             "Waste": 9290.659710999927,
             "Waste %": 0.0182,
             "Down Time": 260.63,
-            "OEE %": 0.919,
+            "OEE %": 0.9172,
             "Performance %": 0.954,
             "Availability %": 0.9576,
             "Quality %": 1.0,
@@ -1447,7 +1447,7 @@ const dashboardData = {
             "Waste": 8925.958213999867,
             "Waste %": 0.013,
             "Down Time": 24.05,
-            "OEE %": 0.918,
+            "OEE %": 0.9166,
             "Performance %": 0.9477,
             "Availability %": 0.9672,
             "Quality %": 1.0,
@@ -1462,7 +1462,7 @@ const dashboardData = {
             "Waste": 8594.0,
             "Waste %": 0.0124,
             "Down Time": 36.9,
-            "OEE %": 0.917,
+            "OEE %": 0.9157,
             "Performance %": 0.9348,
             "Availability %": 0.9796,
             "Quality %": 1.0,
@@ -1477,7 +1477,7 @@ const dashboardData = {
             "Waste": 8293.0,
             "Waste %": 0.013,
             "Down Time": 75.9,
-            "OEE %": 0.9256,
+            "OEE %": 0.9241,
             "Performance %": 0.9659,
             "Availability %": 0.9568,
             "Quality %": 1.0,
@@ -1503,8 +1503,8 @@ const dashboardData = {
         {
             "Month": "2026-11-01",
             "Plant": "IPAK",
-            "Production": 1665601.0080000001,
-            "Waste": 65134.351000000024,
+            "Production": 1784700.0,
+            "Waste": 73500.0,
             "Waste %": 0.0376,
             "Down Time": 72.48,
             "OEE %": 0.8557,
@@ -1522,7 +1522,7 @@ const dashboardData = {
             "Waste": 7941.505978499888,
             "Waste %": 0.0128,
             "Down Time": 51.01,
-            "OEE %": 0.9165,
+            "OEE %": 0.9149,
             "Performance %": 0.9428,
             "Availability %": 0.9704,
             "Quality %": 1.0,
@@ -16183,619 +16183,1340 @@ const dashboardData = {
             "Month": "2026-02-01",
             "Plant": "PETPAK",
             "Erema Production": 253341.17,
-            "Erema(KG/KWH)": 0.37
+            "Erema(KG/KWH)": 0.37,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-01-26",
             "Plant": "GPAK",
             "Erema Production": 179200.0,
-            "Erema(KG/KWH)": 0.56
+            "Erema(KG/KWH)": 0.56,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-02-26",
             "Plant": "GPAK",
             "Erema Production": 174366.0,
-            "Erema(KG/KWH)": 0.39
+            "Erema(KG/KWH)": 0.39,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-03-26",
             "Plant": "GPAK",
             "Erema Production": 145550.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-04-26",
             "Plant": "GPAK",
             "Erema Production": 86500.0,
-            "Erema(KG/KWH)": 0.45
+            "Erema(KG/KWH)": 0.45,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-05-26",
             "Plant": "GPAK",
             "Erema Production": 183650.0,
-            "Erema(KG/KWH)": 0.42
+            "Erema(KG/KWH)": 0.42,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-06-26",
             "Plant": "GPAK",
             "Erema Production": 168520.0,
-            "Erema(KG/KWH)": 0.4
+            "Erema(KG/KWH)": 0.4,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-07-26",
             "Plant": "GPAK",
             "Erema Production": 255102.0,
-            "Erema(KG/KWH)": 0.42
+            "Erema(KG/KWH)": 0.42,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-08-26",
             "Plant": "GPAK",
             "Erema Production": 231263.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-09-26",
             "Plant": "GPAK",
             "Erema Production": 236560.0,
-            "Erema(KG/KWH)": 0.42
+            "Erema(KG/KWH)": 0.42,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-10-26",
             "Plant": "GPAK",
             "Erema Production": 222360.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-11-26",
             "Plant": "GPAK",
             "Erema Production": 213614.0,
-            "Erema(KG/KWH)": 0.39
+            "Erema(KG/KWH)": 0.39,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-12-26",
             "Plant": "GPAK",
             "Erema Production": 202102.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-01-26",
             "Plant": "GPAK",
             "Erema Production": 171150.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-03-26",
             "Plant": "PETPAK",
             "Erema Production": 0.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-03-26",
             "Plant": "PETPAK",
             "Erema Production": 152931.19,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-02-26",
             "Plant": "PETPAK",
             "Erema Production": 239354.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-03-26",
             "Plant": "PETPAK",
             "Erema Production": 184500.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-04-26",
             "Plant": "PETPAK",
             "Erema Production": 216251.34,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-05-26",
             "Plant": "PETPAK",
             "Erema Production": 202436.393,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-06-26",
             "Plant": "PETPAK",
             "Erema Production": 242292.119,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-07-26",
             "Plant": "PETPAK",
             "Erema Production": 14587.808,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-08-26",
             "Plant": "PETPAK",
             "Erema Production": 272285.35,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-09-26",
             "Plant": "PETPAK",
             "Erema Production": 366292.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-10-26",
             "Plant": "PETPAK",
             "Erema Production": 373234.5,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-11-26",
             "Plant": "PETPAK",
             "Erema Production": 320493.29,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2024-12-26",
             "Plant": "PETPAK",
             "Erema Production": 348740.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-01-26",
             "Plant": "PETPAK",
             "Erema Production": 132922.0,
-            "Erema(KG/KWH)": 0.7679247389519317
+            "Erema(KG/KWH)": 0.7679247389519317,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-02-26",
             "Plant": "PETPAK",
             "Erema Production": 58478.23,
-            "Erema(KG/KWH)": 0.4049712174940999
+            "Erema(KG/KWH)": 0.4049712174940999,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-03-26",
             "Plant": "PETPAK",
             "Erema Production": 71798.88,
-            "Erema(KG/KWH)": 0.3795880938532746
+            "Erema(KG/KWH)": 0.3795880938532746,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-04-26",
             "Plant": "PETPAK",
             "Erema Production": 72776.59,
-            "Erema(KG/KWH)": 0.36956939037676817
+            "Erema(KG/KWH)": 0.36956939037676817,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-05-26",
             "Plant": "PETPAK",
             "Erema Production": 108248.454,
-            "Erema(KG/KWH)": 0.402943399080785
+            "Erema(KG/KWH)": 0.402943399080785,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-06-26",
             "Plant": "PETPAK",
             "Erema Production": 54414.29,
-            "Erema(KG/KWH)": 0.41235491632804544
+            "Erema(KG/KWH)": 0.41235491632804544,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-07-26",
             "Plant": "PETPAK",
             "Erema Production": 67263.792,
-            "Erema(KG/KWH)": 0.43742701868488176
+            "Erema(KG/KWH)": 0.43742701868488176,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-08-26",
             "Plant": "PETPAK",
             "Erema Production": 79433.0,
-            "Erema(KG/KWH)": 0.430261981795979
+            "Erema(KG/KWH)": 0.430261981795979,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-09-26",
             "Plant": "PETPAK",
             "Erema Production": 118137.04,
-            "Erema(KG/KWH)": 0.3706204252281926
+            "Erema(KG/KWH)": 0.3706204252281926,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-10-26",
             "Plant": "PETPAK",
             "Erema Production": 94893.933,
-            "Erema(KG/KWH)": 0.402891931984735
+            "Erema(KG/KWH)": 0.402891931984735,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-11-26",
             "Plant": "PETPAK",
             "Erema Production": 117320.0,
-            "Erema(KG/KWH)": 0.4000879874039085
+            "Erema(KG/KWH)": 0.4000879874039085,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-12-26",
             "Plant": "PETPAK",
             "Erema Production": 128827.85399999999,
-            "Erema(KG/KWH)": 0.41903542392057463
+            "Erema(KG/KWH)": 0.41903542392057463,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-01-26",
             "Plant": "PETPAK",
             "Erema Production": 130471.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-02-26",
             "Plant": "GPAK",
             "Erema Production": 190350.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-01-26",
             "Plant": "IPAK",
             "Erema Production": 140600.0,
-            "Erema(KG/KWH)": 0.38
+            "Erema(KG/KWH)": 0.38,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-02-26",
             "Plant": "IPAK",
             "Erema Production": 205800.0,
-            "Erema(KG/KWH)": 0.38
+            "Erema(KG/KWH)": 0.38,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-03-26",
             "Plant": "IPAK",
             "Erema Production": 324000.0,
-            "Erema(KG/KWH)": 0.36
+            "Erema(KG/KWH)": 0.36,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-04-26",
             "Plant": "IPAK",
             "Erema Production": 243500.0,
-            "Erema(KG/KWH)": 0.34
+            "Erema(KG/KWH)": 0.34,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-05-26",
             "Plant": "IPAK",
             "Erema Production": 427400.0,
-            "Erema(KG/KWH)": 0.37
+            "Erema(KG/KWH)": 0.37,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-06-26",
             "Plant": "IPAK",
             "Erema Production": 239600.0,
-            "Erema(KG/KWH)": 0.39
+            "Erema(KG/KWH)": 0.39,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-07-26",
             "Plant": "IPAK",
             "Erema Production": 169100.0,
-            "Erema(KG/KWH)": 0.46
+            "Erema(KG/KWH)": 0.46,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-08-26",
             "Plant": "IPAK",
             "Erema Production": 240800.0,
-            "Erema(KG/KWH)": 0.49
+            "Erema(KG/KWH)": 0.49,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-09-26",
             "Plant": "IPAK",
             "Erema Production": 165600.0,
-            "Erema(KG/KWH)": 0.72
+            "Erema(KG/KWH)": 0.72,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-10-26",
             "Plant": "IPAK",
             "Erema Production": 200200.0,
-            "Erema(KG/KWH)": 0.54
+            "Erema(KG/KWH)": 0.54,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-11-26",
             "Plant": "IPAK",
             "Erema Production": 178500.0,
-            "Erema(KG/KWH)": 0.55
+            "Erema(KG/KWH)": 0.55,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-12-26",
             "Plant": "IPAK",
             "Erema Production": 236000.0,
-            "Erema(KG/KWH)": 0.42
+            "Erema(KG/KWH)": 0.42,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-01-01",
             "Plant": "IPAK",
             "Erema Production": 234070.0,
-            "Erema(KG/KWH)": 0.46
+            "Erema(KG/KWH)": 0.46,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-02-01",
             "Plant": "IPAK",
             "Erema Production": 241958.0,
-            "Erema(KG/KWH)": 0.43
+            "Erema(KG/KWH)": 0.43,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-01-26",
             "Plant": "CPAK",
             "Erema Production": 41060.172,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-02-26",
             "Plant": "CPAK",
             "Erema Production": 12480.487,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-03-26",
             "Plant": "CPAK",
             "Erema Production": 4986.346,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-04-26",
             "Plant": "CPAK",
             "Erema Production": 1045.839,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-05-26",
             "Plant": "CPAK",
             "Erema Production": 6204.11,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-06-26",
             "Plant": "CPAK",
             "Erema Production": 4546.52,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-07-26",
             "Plant": "CPAK",
             "Erema Production": 976.712,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-08-26",
             "Plant": "CPAK",
             "Erema Production": 11020.68,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-09-26",
             "Plant": "CPAK",
             "Erema Production": 1566.89,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-10-26",
             "Plant": "CPAK",
             "Erema Production": 11476.15,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-11-26",
             "Plant": "CPAK",
             "Erema Production": 15226.618,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2025-12-26",
             "Plant": "CPAK",
             "Erema Production": 11919.14,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-01-01",
             "Plant": "CPAK",
             "Erema Production": 16104.35,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-03-26",
             "Plant": "GPAK",
             "Erema Production": 210100.0,
-            "Erema(KG/KWH)": 0.39
+            "Erema(KG/KWH)": 0.39,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-03-01",
             "Plant": "IPAK",
             "Erema Production": 282952.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-04-01",
             "Plant": "PETPAK",
             "Erema Production": 184873.07,
-            "Erema(KG/KWH)": 0.34
+            "Erema(KG/KWH)": 0.34,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-04-26",
             "Plant": "GPAK",
             "Erema Production": 141500.0,
-            "Erema(KG/KWH)": 0.398
+            "Erema(KG/KWH)": 0.398,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-04-01",
             "Plant": "IPAK",
             "Erema Production": 260079.0,
-            "Erema(KG/KWH)": 0.40314839700518335
+            "Erema(KG/KWH)": 0.40314839700518335,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-02-01",
             "Plant": "CPAK",
             "Erema Production": 15590.49,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-03-01",
             "Plant": "CPAK",
             "Erema Production": 58577.24,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-04-01",
             "Plant": "CPAK",
             "Erema Production": 3603.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-05-01",
             "Plant": "PETPAK",
             "Erema Production": 148429.0,
-            "Erema(KG/KWH)": 0.33
+            "Erema(KG/KWH)": 0.33,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-05-26",
             "Plant": "GPAK",
             "Erema Production": 63150.0,
-            "Erema(KG/KWH)": 0.37
+            "Erema(KG/KWH)": 0.37,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-05-01",
             "Plant": "CPAK",
             "Erema Production": 46704.79,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-06-01",
             "Plant": "PETPAK",
             "Erema Production": 106995.0,
-            "Erema(KG/KWH)": 0.24
+            "Erema(KG/KWH)": 0.24,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-06-26",
             "Plant": "GPAK",
             "Erema Production": 172700.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-06-01",
             "Plant": "IPAK",
             "Erema Production": 251790.0,
-            "Erema(KG/KWH)": 0.41
+            "Erema(KG/KWH)": 0.41,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-06-01",
             "Plant": "CPAK",
             "Erema Production": 0.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-07-26",
             "Plant": "GPAK",
             "Erema Production": 150100.0,
-            "Erema(KG/KWH)": 0.39
+            "Erema(KG/KWH)": 0.39,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-08-26",
             "Plant": "GPAK",
             "Erema Production": 231000.0,
-            "Erema(KG/KWH)": 0.37
+            "Erema(KG/KWH)": 0.37,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-07-01",
             "Plant": "IPAK",
             "Erema Production": 242767.5,
-            "Erema(KG/KWH)": 0.43
+            "Erema(KG/KWH)": 0.43,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-08-01",
             "Plant": "IPAK",
             "Erema Production": 137366.809,
-            "Erema(KG/KWH)": 0.4
+            "Erema(KG/KWH)": 0.4,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-09-01",
             "Plant": "IPAK",
             "Erema Production": 209350.0,
-            "Erema(KG/KWH)": 0.44
+            "Erema(KG/KWH)": 0.44,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-10-01",
             "Plant": "IPAK",
             "Erema Production": 226234.135,
-            "Erema(KG/KWH)": 0.46
+            "Erema(KG/KWH)": 0.46,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-07-01",
             "Plant": "PETPAK",
             "Erema Production": 105740.0,
-            "Erema(KG/KWH)": 0.28
+            "Erema(KG/KWH)": 0.28,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-08-01",
             "Plant": "PETPAK",
             "Erema Production": 200090.55,
-            "Erema(KG/KWH)": 0.33
+            "Erema(KG/KWH)": 0.33,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-09-01",
             "Plant": "PETPAK",
             "Erema Production": 217299.15,
-            "Erema(KG/KWH)": 0.35
+            "Erema(KG/KWH)": 0.35,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-10-01",
             "Plant": "PETPAK",
             "Erema Production": 197480.699,
-            "Erema(KG/KWH)": 0.28
+            "Erema(KG/KWH)": 0.28,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-09-26",
             "Plant": "GPAK",
             "Erema Production": 195300.0,
-            "Erema(KG/KWH)": 0.35
+            "Erema(KG/KWH)": 0.35,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-10-26",
             "Plant": "GPAK",
             "Erema Production": 110900.0,
-            "Erema(KG/KWH)": 0.42
+            "Erema(KG/KWH)": 0.42,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-07-01",
             "Plant": "CPAK",
             "Erema Production": 10033.41,
-            "Erema(KG/KWH)": 0.34916669535326317
+            "Erema(KG/KWH)": 0.34916669535326317,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-08-01",
             "Plant": "CPAK",
             "Erema Production": 85490.02,
-            "Erema(KG/KWH)": 0.34275365275252623
+            "Erema(KG/KWH)": 0.34275365275252623,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-09-01",
             "Plant": "CPAK",
             "Erema Production": 7111.35,
-            "Erema(KG/KWH)": 0.3357839583224331
+            "Erema(KG/KWH)": 0.3357839583224331,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-10-01",
             "Plant": "CPAK",
-            "Erema Production": 28134.0,
-            "Erema(KG/KWH)": 0.37028270288541315
+            "Erema Production": 314.479,
+            "Erema(KG/KWH)": 0.37028270288541315,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-11-01",
             "Plant": "PETPAK",
             "Erema Production": 161590.0,
-            "Erema(KG/KWH)": 0.28
+            "Erema(KG/KWH)": 0.28,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 2149637.09097
         },
         {
             "Month": "2026-11-01",
             "Plant": "IPAK",
             "Erema Production": 151222.352,
-            "Erema(KG/KWH)": 0.44
+            "Erema(KG/KWH)": 0.44,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-11-01",
             "Plant": "CPAK",
-            "Erema Production": 13955.0,
-            "Erema(KG/KWH)": 0.0
+            "Erema Production": 5424.781,
+            "Erema(KG/KWH)": 0.0,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         },
         {
             "Month": "2026-11-26",
             "Plant": "GPAK",
             "Erema Production": 208150.0,
-            "Erema(KG/KWH)": 0.36
+            "Erema(KG/KWH)": 0.36,
+            "Unnamed: 4": 0.0,
+            "Unnamed: 5": 0.0,
+            "Unnamed: 6": 0.0,
+            "Unnamed: 7": 0.0,
+            "Unnamed: 8": 0.0,
+            "Unnamed: 9": 0.0,
+            "Unnamed: 10": 0.0
         }
     ],
     "trialsData": [
