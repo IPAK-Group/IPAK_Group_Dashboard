@@ -7,9 +7,9 @@ const dashboardData = {
             "Waste": 63010.0,
             "Waste %": 0.0273,
             "Down Time": 62.8,
-            "OEE %": 0.8206,
-            "Performance %": 0.8978,
-            "Availability %": 0.9144,
+            "OEE %": 0.8205,
+            "Performance %": 0.914,
+            "Availability %": 0.8978,
             "Quality %": 1.0,
             "KWh/Kg Plant": 1.07,
             "Rs/Kg Plant": 32.87,
@@ -22,7 +22,7 @@ const dashboardData = {
             "Waste": 114764.06,
             "Waste %": 0.0485,
             "Down Time": 68.3,
-            "OEE %": 0.8355,
+            "OEE %": 0.8587,
             "Performance %": 0.9034,
             "Availability %": 0.9299,
             "Quality %": 1.0,
@@ -37,7 +37,7 @@ const dashboardData = {
             "Waste": 42758.0,
             "Waste %": 0.0302,
             "Down Time": 13.64,
-            "OEE %": 0.8791,
+            "OEE %": 0.8912,
             "Performance %": 0.9276,
             "Availability %": 0.9515,
             "Quality %": 1.0,
@@ -67,7 +67,7 @@ const dashboardData = {
             "Waste": 8857.096386000048,
             "Waste %": 0.0132,
             "Down Time": 79.37,
-            "OEE %": 0.9057,
+            "OEE %": 0.917,
             "Performance %": 0.9413,
             "Availability %": 0.9556,
             "Quality %": 1.0,
@@ -82,7 +82,7 @@ const dashboardData = {
             "Waste": 84894.0,
             "Waste %": 0.0349,
             "Down Time": 51.27,
-            "OEE %": 0.8154,
+            "OEE %": 0.8285,
             "Performance %": 0.9074,
             "Availability %": 0.8994,
             "Quality %": 0.9998,
@@ -112,7 +112,7 @@ const dashboardData = {
             "Waste": 89119.63,
             "Waste %": 0.0357,
             "Down Time": 37.4,
-            "OEE %": 0.866,
+            "OEE %": 0.8606,
             "Performance %": 0.8913,
             "Availability %": 0.9527,
             "Quality %": 1.0,
@@ -142,10 +142,10 @@ const dashboardData = {
             "Waste": 201931.3,
             "Waste %": 0.0972,
             "Down Time": 142.0,
-            "OEE %": 0.6967,
+            "OEE %": 0.6954,
             "Performance %": 0.8415,
             "Availability %": 0.7975,
-            "Quality %": 1.0,
+            "Quality %": 0.9993,
             "KWh/Kg Plant": 0.81,
             "Rs/Kg Plant": 26.88,
             "No of Grade Changes": 103
@@ -522,7 +522,7 @@ const dashboardData = {
             "Availability %": 0.885,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 13
         },
         {
@@ -537,7 +537,7 @@ const dashboardData = {
             "Availability %": 0.8595,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 5
         },
         {
@@ -552,7 +552,7 @@ const dashboardData = {
             "Availability %": 0.7786,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 3
         },
         {
@@ -567,7 +567,7 @@ const dashboardData = {
             "Availability %": 0.7255,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 11
         },
         {
@@ -582,7 +582,7 @@ const dashboardData = {
             "Availability %": 0.87375,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 12
         },
         {
@@ -597,7 +597,7 @@ const dashboardData = {
             "Availability %": 0.994,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 0
         },
         {
@@ -612,7 +612,7 @@ const dashboardData = {
             "Availability %": 0.8438,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 34
         },
         {
@@ -627,7 +627,7 @@ const dashboardData = {
             "Availability %": 0.6225,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 19
         },
         {
@@ -642,7 +642,7 @@ const dashboardData = {
             "Availability %": 0.5807,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 39
         },
         {
@@ -657,7 +657,7 @@ const dashboardData = {
             "Availability %": 0.8411,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 39
         },
         {
@@ -672,7 +672,7 @@ const dashboardData = {
             "Availability %": 0.8551,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.0,
-            "Rs/Kg Plant": 0.0,
+            "Rs/Kg Plant": 0,
             "No of Grade Changes": 29
         },
         {
@@ -1042,10 +1042,10 @@ const dashboardData = {
             "Waste": 70526.0,
             "Waste %": 0.0306,
             "Down Time": 68.21,
-            "OEE %": 0.847,
-            "Performance %": 0.923,
-            "Availability %": 0.918,
-            "Quality %": 1.0,
+            "OEE %": 0.8424,
+            "Performance %": 0.918,
+            "Availability %": 0.923,
+            "Quality %": 0.994,
             "KWh/Kg Plant": 0.98,
             "Rs/Kg Plant": 31.55,
             "No of Grade Changes": 56
@@ -1057,10 +1057,10 @@ const dashboardData = {
             "Waste": 60500.0,
             "Waste %": 0.0309,
             "Down Time": 53.02,
-            "OEE %": 0.84088,
-            "Performance %": 0.92,
-            "Availability %": 0.914,
-            "Quality %": 1.0,
+            "OEE %": 0.836,
+            "Performance %": 0.914,
+            "Availability %": 0.92,
+            "Quality %": 0.994,
             "KWh/Kg Plant": 1.07,
             "Rs/Kg Plant": 32.87,
             "No of Grade Changes": 56
@@ -1072,7 +1072,7 @@ const dashboardData = {
             "Waste": 10675.278655000031,
             "Waste %": 0.02302196683638003,
             "Down Time": 240.5,
-            "OEE %": 0.8677,
+            "OEE %": 0.871,
             "Performance %": 0.9004,
             "Availability %": 0.9638,
             "Quality %": 1.0,
@@ -1087,7 +1087,7 @@ const dashboardData = {
             "Waste": 7009.38,
             "Waste %": 0.0116,
             "Down Time": 37.9,
-            "OEE %": 0.8915,
+            "OEE %": 0.894,
             "Performance %": 0.9221,
             "Availability %": 0.952,
             "Quality %": 1.0,
@@ -1102,10 +1102,10 @@ const dashboardData = {
             "Waste": 32023.0,
             "Waste %": 0.027615828579204724,
             "Down Time": 74.933,
-            "OEE %": 0.85536,
-            "Performance %": 0.96,
-            "Availability %": 0.8913,
-            "Quality %": 1.0,
+            "OEE %": 0.8548,
+            "Performance %": 0.891,
+            "Availability %": 0.96,
+            "Quality %": 0.999,
             "KWh/Kg Plant": 1.13,
             "Rs/Kg Plant": 36.05,
             "No of Grade Changes": 66
@@ -1117,7 +1117,7 @@ const dashboardData = {
             "Waste": 9762.212433999986,
             "Waste %": 0.0167,
             "Down Time": 107.8,
-            "OEE %": 0.8881,
+            "OEE %": 0.891,
             "Performance %": 0.9361,
             "Availability %": 0.9456,
             "Quality %": 1.0,
@@ -1162,7 +1162,7 @@ const dashboardData = {
             "Waste": 10303.668997500092,
             "Waste %": 0.0189,
             "Down Time": 137.33,
-            "OEE %": 0.8649,
+            "OEE %": 0.869,
             "Performance %": 0.9002,
             "Availability %": 0.9609,
             "Quality %": 1.0,
@@ -1177,10 +1177,10 @@ const dashboardData = {
             "Waste": 18423.219,
             "Waste %": 0.0305,
             "Down Time": 50.0,
-            "OEE %": 0.8791,
-            "Performance %": 0.953,
-            "Availability %": 0.922,
-            "Quality %": 1.0,
+            "OEE %": 0.8755,
+            "Performance %": 0.922,
+            "Availability %": 0.953,
+            "Quality %": 0.996,
             "KWh/Kg Plant": 1.4,
             "Rs/Kg Plant": 43.02,
             "No of Grade Changes": 37
@@ -1192,7 +1192,7 @@ const dashboardData = {
             "Waste": 77802.15,
             "Waste %": 0.0498,
             "Down Time": 311.2,
-            "OEE %": 0.8617,
+            "OEE %": 0.8737,
             "Performance %": 0.9555,
             "Availability %": 0.8954,
             "Quality %": 1.0,
@@ -1207,7 +1207,7 @@ const dashboardData = {
             "Waste": 120700.0,
             "Waste %": 0.0443,
             "Down Time": 61.34,
-            "OEE %": 0.7543,
+            "OEE %": 0.7722,
             "Performance %": 0.9164,
             "Availability %": 0.8231,
             "Quality %": 1.0,
@@ -1222,10 +1222,10 @@ const dashboardData = {
             "Waste": 55960.0,
             "Waste %": 0.0298,
             "Down Time": 75.606,
-            "OEE %": 0.8752,
-            "Performance %": 0.9801,
-            "Availability %": 0.8983,
-            "Quality %": 1.0,
+            "OEE %": 0.8698,
+            "Performance %": 0.898,
+            "Availability %": 0.9801,
+            "Quality %": 0.988,
             "KWh/Kg Plant": 1.326,
             "Rs/Kg Plant": 40.94,
             "No of Grade Changes": 39
@@ -1237,7 +1237,7 @@ const dashboardData = {
             "Waste": 8324.40300000005,
             "Waste %": 0.0133,
             "Down Time": 40.81,
-            "OEE %": 0.9234,
+            "OEE %": 0.925,
             "Performance %": 0.9627,
             "Availability %": 0.9592,
             "Quality %": 1.0,
@@ -1252,7 +1252,7 @@ const dashboardData = {
             "Waste": 69774.0,
             "Waste %": 0.0381,
             "Down Time": 30.85,
-            "OEE %": 0.8256,
+            "OEE %": 0.8479,
             "Performance %": 0.8922,
             "Availability %": 0.9254,
             "Quality %": 1.0,
@@ -1282,10 +1282,10 @@ const dashboardData = {
             "Waste": 67004.0,
             "Waste %": 0.0293,
             "Down Time": 85.25,
-            "OEE %": 0.8748,
-            "Performance %": 0.95149,
-            "Availability %": 0.9129,
-            "Quality %": 1.0,
+            "OEE %": 0.8592,
+            "Performance %": 0.913,
+            "Availability %": 0.9515,
+            "Quality %": 0.989,
             "KWh/Kg Plant": 1.171,
             "Rs/Kg Plant": 45.55,
             "No of Grade Changes": 56
@@ -1297,10 +1297,10 @@ const dashboardData = {
             "Waste": 52500.0,
             "Waste %": 0.0425,
             "Down Time": 68.8,
-            "OEE %": 0.8518,
-            "Performance %": 0.955,
-            "Availability %": 0.8919,
-            "Quality %": 1.0,
+            "OEE %": 0.8474,
+            "Performance %": 0.892,
+            "Availability %": 0.955,
+            "Quality %": 0.995,
             "KWh/Kg Plant": 1.738,
             "Rs/Kg Plant": 53.82,
             "No of Grade Changes": 41
@@ -1312,10 +1312,10 @@ const dashboardData = {
             "Waste": 42800.0,
             "Waste %": 0.0391,
             "Down Time": 87.3,
-            "OEE %": 0.8714,
-            "Performance %": 0.943,
-            "Availability %": 0.924,
-            "Quality %": 1.0,
+            "OEE %": 0.8705,
+            "Performance %": 0.924,
+            "Availability %": 0.943,
+            "Quality %": 0.999,
             "KWh/Kg Plant": 1.77,
             "Rs/Kg Plant": 57.94,
             "No of Grade Changes": 21
@@ -1327,10 +1327,10 @@ const dashboardData = {
             "Waste": 82340.0,
             "Waste %": 0.03767133917917393,
             "Down Time": 82.8,
-            "OEE %": 0.859,
-            "Performance %": 0.934,
-            "Availability %": 0.92,
-            "Quality %": 1.0,
+            "OEE %": 0.8548,
+            "Performance %": 0.92,
+            "Availability %": 0.934,
+            "Quality %": 0.995,
             "KWh/Kg Plant": 1.15,
             "Rs/Kg Plant": 37.1,
             "No of Grade Changes": 49
@@ -1372,10 +1372,10 @@ const dashboardData = {
             "Waste": 143960.83,
             "Waste %": 4.91,
             "Down Time": 70.15,
-            "OEE %": 0.8742,
+            "OEE %": 0.8728,
             "Performance %": 0.9325,
             "Availability %": 0.9295,
-            "Quality %": 1.0,
+            "Quality %": 0.9994,
             "KWh/Kg Plant": 0.7294189391505862,
             "Rs/Kg Plant": 22.925637257502924,
             "No of Grade Changes": 44
@@ -1387,9 +1387,9 @@ const dashboardData = {
             "Waste": 103506.11,
             "Waste %": 3.31,
             "Down Time": 70.05,
-            "OEE %": 0.8899,
+            "OEE %": 0.888,
             "Performance %": 0.9754,
-            "Availability %": 1.0,
+            "Availability %": 0.9103,
             "Quality %": 1.0,
             "KWh/Kg Plant": 0.6726777703213261,
             "Rs/Kg Plant": 23.402459629478937,
@@ -1432,7 +1432,7 @@ const dashboardData = {
             "Waste": 9290.659710999927,
             "Waste %": 0.0182,
             "Down Time": 260.63,
-            "OEE %": 0.9172,
+            "OEE %": 0.919,
             "Performance %": 0.954,
             "Availability %": 0.9576,
             "Quality %": 1.0,
@@ -1447,7 +1447,7 @@ const dashboardData = {
             "Waste": 8925.958213999867,
             "Waste %": 0.013,
             "Down Time": 24.05,
-            "OEE %": 0.9166,
+            "OEE %": 0.918,
             "Performance %": 0.9477,
             "Availability %": 0.9672,
             "Quality %": 1.0,
@@ -1462,7 +1462,7 @@ const dashboardData = {
             "Waste": 8594.0,
             "Waste %": 0.0124,
             "Down Time": 36.9,
-            "OEE %": 0.9157,
+            "OEE %": 0.917,
             "Performance %": 0.9348,
             "Availability %": 0.9796,
             "Quality %": 1.0,
@@ -1477,7 +1477,7 @@ const dashboardData = {
             "Waste": 8293.0,
             "Waste %": 0.013,
             "Down Time": 75.9,
-            "OEE %": 0.9241,
+            "OEE %": 0.9256,
             "Performance %": 0.9659,
             "Availability %": 0.9568,
             "Quality %": 1.0,
@@ -1487,18 +1487,63 @@ const dashboardData = {
         },
         {
             "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Production": 2149637.09097,
+            "Waste": 84084.80703000026,
+            "Waste %": 3.76,
+            "Down Time": 233.8,
+            "OEE %": 0.8364,
+            "Performance %": 0.958,
+            "Availability %": 0.8681,
+            "Quality %": 1.0,
+            "KWh/Kg Plant": 0.7,
+            "Rs/Kg Plant": "22.01.",
+            "No of Grade Changes": 30
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Production": 1665601.0080000001,
+            "Waste": 65134.351000000024,
+            "Waste %": 0.0376,
+            "Down Time": 72.48,
+            "OEE %": 0.8557,
+            "Performance %": 0.941,
+            "Availability %": 0.915,
+            "Quality %": 0.994,
+            "KWh/Kg Plant": 1.16,
+            "Rs/Kg Plant": 34.02,
+            "No of Grade Changes": 56
+        },
+        {
+            "Month": "2026-11-01",
             "Plant": "CPAK",
             "Production": 612262.4940215001,
             "Waste": 7941.505978499888,
             "Waste %": 0.0128,
             "Down Time": 51.01,
-            "OEE %": 0.9149,
+            "OEE %": 0.9165,
             "Performance %": 0.9428,
             "Availability %": 0.9704,
             "Quality %": 1.0,
             "KWh/Kg Plant": 1.072,
             "Rs/Kg Plant": 31.45,
             "No of Grade Changes": 10
+        },
+        {
+            "Month": "2026-11-26",
+            "Plant": "GPAK",
+            "Production": 2845060.0,
+            "Waste": 65130.0,
+            "Waste %": 0.0224,
+            "Down Time": 20.59,
+            "OEE %": 0.8818,
+            "Performance %": 0.9347,
+            "Availability %": 0.9628,
+            "Quality %": 0.9979,
+            "KWh/Kg Plant": 0.87,
+            "Rs/Kg Plant": 30.72,
+            "No of Grade Changes": 35
         }
     ],
     "productData": [
@@ -15378,6 +15423,377 @@ const dashboardData = {
         },
         {
             "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain PET",
+            "Product": "PTN01-12",
+            "Production": 1041400.2529499999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN01-12",
+            "Production": 415250.12129999994
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN01-19",
+            "Production": 2308.98
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN00-12",
+            "Production": 205530.14066999996
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN01-10",
+            "Production": 33668.760749999994
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain PET",
+            "Product": "PTN01-10",
+            "Production": 249527.74499999997
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain Twist PET",
+            "Product": "PTN01T-23",
+            "Production": 21298.363859999998
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated Twist PET",
+            "Product": "PVTN01ST-18",
+            "Production": 15667.1862
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain Twist PET",
+            "Product": "PTN01T-18",
+            "Production": 6995.713499999999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN00-10",
+            "Production": 64784.07323999999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN00XP-12",
+            "Production": 45295.3407
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Chemical Treated PET",
+            "Product": "PVTN01XP-12",
+            "Production": 24314.072699999997
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain PET",
+            "Product": "PTN01-25",
+            "Production": 14820.3021
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Product Type": "Plain PET",
+            "Product": "PTN01-36",
+            "Production": 8776.037999999999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Cigerete Grade",
+            "Product": "CG44H20",
+            "Production": 64216.787
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Cigerete Grade",
+            "Product": "CG99N23",
+            "Production": 38934.224
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable (Medium Barrier)",
+            "Product": "MB21R-17",
+            "Production": 12746.71
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable (Medium Barrier)",
+            "Product": "MB21R-20",
+            "Production": 11767.49
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21S-18",
+            "Production": 13360.683
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21S-20",
+            "Production": 12689.006
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21S-30",
+            "Production": 13038.44
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable PI",
+            "Product": "MB21SPI-18",
+            "Production": 1570.733
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable (Laminate)",
+            "Product": "MBX21R-18",
+            "Production": 29975.85
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Matt improved SIT B/S Seal",
+            "Product": "MT21C-30",
+            "Production": 12156.331
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Matt B/S PCR Cold Re",
+            "Product": "MT21UPC-20",
+            "Production": 1123.512
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Pearl White Label Low Density",
+            "Product": "OLC216-38",
+            "Production": 13020.54
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Pearlized White Label",
+            "Product": "OLC217-38",
+            "Production": 77855.54
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Pearlized White Label",
+            "Product": "OLC217-40",
+            "Production": 878.48
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "White Solid",
+            "Product": "OW219-30",
+            "Production": 23331.83
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Pearlized Soap Grade",
+            "Product": "PRL(SG)25",
+            "Production": 12353.72
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Opaque",
+            "Product": "PRL25",
+            "Production": 4387.24
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Opaque",
+            "Product": "PRL30",
+            "Production": 6903.71
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Pearlized White Label",
+            "Product": "PWLO38",
+            "Production": 40634.13
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-15",
+            "Production": 4696.6
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-20",
+            "Production": 54706.691
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-25",
+            "Production": 55064.787
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-30",
+            "Production": 83248.7
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-35",
+            "Production": 6505.51
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-40",
+            "Production": 19433.15
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (PIR)",
+            "Product": "TH21PI-23",
+            "Production": 176186.374
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (PIR)",
+            "Product": "TH21PI-25",
+            "Production": 179520.626
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (PIR)",
+            "Product": "TH21PI-30",
+            "Production": 11720.05
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "THO18",
+            "Production": 89123.409
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "THO20",
+            "Production": 1705.413
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable",
+            "Product": "THO30",
+            "Production": 103240.826
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable HB",
+            "Product": "THOMHB15",
+            "Production": 51764.24
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Metalizeable UHB",
+            "Product": "THOMUHB15",
+            "Production": 132390.42
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (Label)",
+            "Product": "TL21-28",
+            "Production": 33567.72
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (Label)",
+            "Product": "TL21-30",
+            "Production": 2946.216
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable (Label)",
+            "Product": "TL21-35",
+            "Production": 14447.0
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Non-Sealable",
+            "Product": "TN01PI-20",
+            "Production": 944.84
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Non-Sealable",
+            "Product": "TNBPL10",
+            "Production": 248650.13
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Product Type": "Sealable Holographic",
+            "Product": "TNH11-12",
+            "Production": 4793.35
+        },
+        {
+            "Month": "2026-11-01",
             "Plant": "CPAK",
             "Product Type": "Metalizable",
             "Product": "JR-CMB21S-25",
@@ -15431,6 +15847,335 @@ const dashboardData = {
             "Product Type": "Sealable",
             "Product": "JR-CTH21-50",
             "Production": 466.944
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-30",
+            "Production": 206470.992
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable (MB)",
+            "Product": "MB21MB-15",
+            "Production": 63185.2
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-35",
+            "Production": 30196.6912
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-40",
+            "Production": 45610.4064
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-25",
+            "Production": 142476.51704
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Cigratte Grade",
+            "Product": "CG-44H-20",
+            "Production": 64216.7838
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable (Overwrap)",
+            "Product": "ThoW-25",
+            "Production": 66734.51199999999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21-20",
+            "Production": 200514.25680000003
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21S-18",
+            "Production": 56549.28344
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizable",
+            "Product": "THOM18",
+            "Production": 64871.13256
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN01-35",
+            "Production": 30416.672000000002
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain (Tape grade)",
+            "Product": "TNIT-23",
+            "Production": 199392.36512
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "THO40",
+            "Production": 5526.976
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain (Tape grade)",
+            "Product": "TNIT-25",
+            "Production": 37746.176
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TNO18",
+            "Production": 34704.6336
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain (Tape grade)",
+            "Product": "TT01-25",
+            "Production": 5643.456
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN02-18",
+            "Production": 7370.3136
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN02-20",
+            "Production": 3756.48
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TNO-20",
+            "Production": 43098.879199999996
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain (Release)",
+            "Product": "TN01U-20",
+            "Production": 10079.887999999999
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TNN30",
+            "Production": 340266.8048
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TNOT25",
+            "Production": 2116.296
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TNO30",
+            "Production": 45523.296
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain (Flame Treated)",
+            "Product": "STT01-28",
+            "Production": 4821.544
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN00-20",
+            "Production": 22355.819200000005
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN01-15",
+            "Production": 3846.7
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable (Broadseal)",
+            "Product": "THoM111-18",
+            "Production": 103440.376
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizable",
+            "Product": "THoM20",
+            "Production": 21768.730880000003
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21S-20",
+            "Production": 181065.2064
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable",
+            "Product": "MB21SPI-18",
+            "Production": 1570.7328
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "THO18",
+            "Production": 67483.52
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "THO30",
+            "Production": 132658.2764
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21PI-25",
+            "Production": 181018.6248
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "THO25",
+            "Production": 9266.39896
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "TH21PI-23",
+            "Production": 183429.58400000003
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Plain",
+            "Product": "TN01PI-20",
+            "Production": 944.8400000000003
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable (label)",
+            "Product": "TL21-30",
+            "Production": 2946.216
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Cigratte Grade",
+            "Product": "CG-99N-23",
+            "Production": 38934.219999999994
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable (Overwrap)",
+            "Product": "THoW-18",
+            "Production": 3538.08
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Matt",
+            "Product": "MT21D-20",
+            "Production": 24378.684200000003
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Matt",
+            "Product": "MATTWL20",
+            "Production": 25921.373399999997
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Matt",
+            "Product": "MT21UPC-20",
+            "Production": 1123.512
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Matt",
+            "Product": "MATTWL-15",
+            "Production": 41979.3296
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Matt (Low SIT)",
+            "Product": "MT21C-30",
+            "Production": 12156.3312
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable",
+            "Product": "THO20",
+            "Production": 43650.0896
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Sealable (label)",
+            "Product": "TL21-40",
+            "Production": 26628.0768
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "GPAK",
+            "Product Type": "Metalizeable (HB)",
+            "Product": "THOMHB15",
+            "Production": 3666.624
         }
     ],
     "eremaData": [
@@ -16025,14 +16770,32 @@ const dashboardData = {
         {
             "Month": "2026-10-01",
             "Plant": "CPAK",
-            "Erema Production": 314.479,
+            "Erema Production": 28134.0,
             "Erema(KG/KWH)": 0.37028270288541315
         },
         {
             "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Erema Production": 161590.0,
+            "Erema(KG/KWH)": 0.28
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Erema Production": 151222.352,
+            "Erema(KG/KWH)": 0.44
+        },
+        {
+            "Month": "2026-11-01",
             "Plant": "CPAK",
-            "Erema Production": 5424.781,
+            "Erema Production": 13955.0,
             "Erema(KG/KWH)": 0.0
+        },
+        {
+            "Month": "2026-11-26",
+            "Plant": "GPAK",
+            "Erema Production": 208150.0,
+            "Erema(KG/KWH)": 0.36
         }
     ],
     "trialsData": [
@@ -16918,7 +17681,7 @@ const dashboardData = {
         },
         {
             "Date": "2026-11-23",
-            "Plant": "CPAK",
+            "Plant": "GPAK",
             "Product Type": "Metalizable",
             "Product": "THOM(HB)15",
             "Production": 3666,
@@ -17617,12 +18380,36 @@ const dashboardData = {
             "Down Time": 7.3
         },
         {
+            "Month": "2026-11-01",
+            "Plant": "PETPAK",
+            "Production": 2070125,
+            "Waste": 55455.0,
+            "Waste %": 0.0268,
+            "Down Time": 103.5
+        },
+        {
+            "Month": "2026-11-01",
+            "Plant": "IPAK",
+            "Production": 1729191,
+            "Waste": 105748.0,
+            "Waste %": 0.0612,
+            "Down Time": 80.0
+        },
+        {
             "Month": "2026-11-26",
             "Plant": "CPAK",
             "Production": 600109,
             "Waste": 36210.0,
             "Waste %": 0.061,
             "Down Time": 12.0
+        },
+        {
+            "Month": "2026-11-26",
+            "Plant": "GPAK",
+            "Production": 3016754,
+            "Waste": 68695.0,
+            "Waste %": 0.0228,
+            "Down Time": 18.0
         }
     ],
     "reconData": [],
